@@ -2,9 +2,9 @@
 
 s=./kaina.sh
 
-    PASS=0
-    FAIL=0
-    KODAS=0
+PASS=0
+FAIL=0
+KODAS=0
 
     # 1) 0
     GAUTA=$("$s" 0)
