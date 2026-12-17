@@ -1,6 +1,6 @@
- #!/usr/bin/env bash
+#!/usr/bin/env bash
 
-    s=./kaina.sh
+s=./kaina.sh
 
     PASS=0
     FAIL=0
