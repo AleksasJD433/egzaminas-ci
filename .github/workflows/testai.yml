@@ -11,3 +11,16 @@ jobs:
       - name: Failo patikros
         run: ./testai.sh
         working-directory: failai
+   kainos-testai:
+     runs-on: ubuntu-latest
+     steps:
+       - name: Parsisiusti repozitorija
+         uses: actions/checkout@v6
+       - name: Paleisti kainos-testas skripta
+         run: ./kainos-testas.sh
+         working-directory: failai
+    diegimas:
+      needs: [bash-testai, kainos-testai]
+      runs-on: ubuntu-latest
+      steps:
+       - run: echo "Diegimas atliktas"
